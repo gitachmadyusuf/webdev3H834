@@ -41,6 +41,7 @@
     $bayar        = $jumlahkamar * $hargakamar;
 ?>
 
+
     <!--Struk Cetak Transaksi-->
     <div class="card-kelompok2" id="data-transaksi" style="margin-top: 20px;">
         <div class="fieldset-kelompok2"> <!--Styling garis putus-putus-->
