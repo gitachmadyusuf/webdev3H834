@@ -1,9 +1,9 @@
 <div class="card-kelompok2" id="top-registrasi">
     <h2 class="h2-kelompok2">Registrasi Calon Tamu Hotel (NIM 816)</h2>
     <div class="landing-links-kelompok2">
-        <?php if ($_SERVER['REQUEST_METHOD'] === 'POST'): ?>
+        <?php if ($_SERVER['REQUEST_METHOD'] === 'POST') { ?>
             <a href="#data-registrasi" class="btn-link-kelompok2">Melihat Data Registrasi</a> |
-        <?php endif; ?>
+        <?php } ?>
         <a href="#bantuan-registrasi" class="btn-link-kelompok2">Bantuan Form</a>
     </div>
 
@@ -28,7 +28,7 @@
 </div>
 
 <!-- OUTPUT DATA REGISTRASI -->
-<?php if ($_SERVER['REQUEST_METHOD'] === 'POST'): ?>
+<?php if ($_SERVER['REQUEST_METHOD'] === 'POST') { ?>
     <div class="card-kelompok2" id="data-registrasi" style="margin-top: 20px;">
         <h3 class="h3-kelompok2">Data Pengunjung Terdaftar</h3>
         <table class="table-output-kelompok2">
@@ -48,7 +48,7 @@
         <br>
         <a href="#top-registrasi" class="back-top-kelompok2">↑ Kembali ke Atas Form</a>
     </div>
-<?php endif; ?>
+<?php } ?>
 
 <div class="card-kelompok2" id="bantuan-registrasi" style="margin-top: 20px;">
     <h3 class="h3-kelompok2">Bantuan Dokumen Registrasi</h3>
