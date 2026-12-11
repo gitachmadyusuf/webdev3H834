@@ -1,0 +1,16 @@
+<button onclick="myFunction()" >Daftar</button>
+
+<p id="demo"></p>
+
+<script>
+    function myFunction() {
+        let person = prompt("Please enter your name", "Achmad Yusuf");
+        if (person != "" && person != null) {
+            document.getElementById("demo").innerHTML =
+            "Hello " + person + "! How are you today?";
+        } else {
+            document.getElementById("demo").innerHTML =
+            "Pendaftaran dibatalkan atau belum diisi.";
+        }
+    }
+</script>
