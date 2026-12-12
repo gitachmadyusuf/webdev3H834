@@ -1,0 +1,55 @@
+<img id="myImage1" src="https://www.w3schools.com/js/pic_bulboff.gif" width="100" height="180" alt="lampu" />
+
+<p>
+    <button id="btnOn" type="button" onclick="light1(1)">Light On</button>
+    <button id="btnOff" type="button" onclick="light1(0)" style="background-color: #dc2626; color: whitesmoke">
+        Light Off!
+    </button>
+</p>
+
+<script>
+    function light1(sw) {
+        const lampu = document.getElementById("myImage1");
+        const btnOn = document.getElementById("btnOn");
+        const btnOff = document.getElementById("btnOff");
+
+        if (sw == 0) {
+            lampu.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+            lampu.style.filter = "none";
+
+            btnOff.style.backgroundColor = "#dc2626";
+            btnOff.style.color = "white";
+            btnOn.style.backgroundColor = "";
+            btnOn.style.color = "";
+        } else {
+            lampu.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+            lampu.style.filter = "hue-rotate(180deg)";
+
+            btnOn.style.backgroundColor = "#2563eb";
+            btnOn.style.color = "white";
+            btnOff.style.backgroundColor = "";
+            btnOff.style.color = "";
+        }
+    }
+</script>
+
+<hr>
+
+<img id="myImage2" src="https://www.w3schools.com/js/pic_bulboff.gif" width="100" height="180">
+
+<p>
+    <button type="button" onclick="light2(1)">Light On</button>
+    <button type="button" onclick="light2(0)">Light Off</button>
+</p>
+
+<script>
+    function light2(sw) {
+        let pic;
+        if (sw == 0) {
+            pic = "https://www.w3schools.com/js/pic_bulboff.gif";
+        } else {
+            pic = "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+        document.getElementById('myImage2').src = pic;
+    }
+</script>

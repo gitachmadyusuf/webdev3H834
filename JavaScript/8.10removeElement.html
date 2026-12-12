@@ -1,0 +1,18 @@
+<h2>Remove an HTML Element</h2>
+
+<p id="id01">Hello World!</p>
+<p id="id02">Hello Sweden!</p>
+
+<script>
+    document.getElementById("id02").remove();
+</script>
+
+
+<p id="pesan">Teks ini akan dihapus jika tombol diklik.</p>
+<button onclick="hapusPesan()">Hapus Teks</button>
+
+<script>
+    function hapusPesan() {
+        document.getElementById("pesan").remove();
+    }
+</script>
